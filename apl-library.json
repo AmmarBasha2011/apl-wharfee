@@ -1,20 +1,20 @@
 {
-  "name": "wharfee",
-  "package": "wharfee",
-  "version": "1.0.0",
-  "title": "مكتبة wharfee — مكتبة wharfee للغة APL للغة APL",
-  "description": "مكتبة wharfee للغة APL. كلمات عربية للغة APL تلف حزمة wharfee.",
-  "entry": "wharfee_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wharfee"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wharfee"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wharfee"
+ "name": "wharfee",
+ "package": "wharfee",
+ "version": "1.0.0",
+ "title": "مكتبة wharfee للغة APL",
+ "description": "مكتبة wharfee للغة APL. كلمات عربية للغة APL تلف حزمة wharfee.",
+ "entry": "wharfee_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wharfee"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wharfee"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wharfee"
 }
